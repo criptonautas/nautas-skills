@@ -59,9 +59,14 @@ Reglas que no se negocian: cuerpo nunca por debajo de 16 px en móvil ni 17 px e
 
 Sin figuras de autoridad ni gurús: la comunidad se representa como pares, sin rostro central. Rostros reales solo con permiso de quien aparece. Nada generado que se presente como foto de la comunidad. El texto dentro de una imagen se rotula en el editor sobre una placa de Paper, no se genera con el modelo.
 
+Sin caras fantasma: nada de cabezas como óvalos lisos con contorno. Quien no debe ser reconocible va de espaldas, en perfil con sombra y algo de modelado, recortado por el encuadre o en trama. El contraste fuerte está permitido —figuras en negro macizo sobre Paper— pero nunca planas: cada figura conserva volumen con trama de semitono y líneas de tinta en el cuerpo y la ropa.
+
 ## 6. Salidas
 
 - **Cero metadatos.** Sin `<title>`, `aria-label`, `<metadata>` ni comentarios en los SVG; sin chunks `tEXt`, `tIME`, `pHYs` ni `caBX` en los PNG; sin productor, creador ni fechas en los PDF.
+- **Logo en cada pieza de la comunidad.** PDFs, presentaciones y documentos llevan el logo horizontal monocromo (`criptonautas-horizontal-una-tinta.svg`), chico, arriba a la izquierda de cada página o diapositiva; la portada lleva el suyo sobre la banda violeta. Abajo, `CRIPTONAUTAS.CO`.
+- **Títulos como en el kit:** Inter Tight 800, letter-spacing −0,02 em, interlínea 1,15, en portadas y en páginas.
+- **WebP siempre.** Toda imagen raster que se publica o se sube (portadas, imágenes destacadas, ilustraciones, resultados de modelos de imagen) se entrega en WebP: con pérdida (`quality` 85–90) para ilustraciones y fotos, sin pérdida cuando la paleta tiene que quedar exacta. PNG solo para íconos y donde la plataforma no acepta WebP. Sin chunks `EXIF`, `XMP` ni `ICCP`.
 - **Reproducible:** la misma fuente da el mismo archivo, byte a byte. Fechas fijas en los builds, nada de reloj ni azar.
 - `dist/` y `docs/` del kit son generados: se edita `src/` y se corre `make`. Nunca se editan a mano.
 
