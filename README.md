@@ -149,3 +149,5 @@ Thanks to [KONVO](https://github.com/kirupa/KONVO), by Kirupa Chinnathambi. We a
 ## License
 
 [CC BY-SA 4.0](LICENSE): free to copy, adapt and share, for any purpose, crediting Criptonautas and **under the same license**. Whoever modifies it has to release their changes the same way: what is free is shared and nobody can close it.
+
+Probado por anonist_dev.
