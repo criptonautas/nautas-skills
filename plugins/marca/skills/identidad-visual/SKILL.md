@@ -82,7 +82,7 @@ Sin caras fantasma: nada de cabezas como óvalos lisos con contorno. Quien no de
 ```
 
 - Sin `style`, `class` ni anchos: pisan el tema y rompen el modo oscuro. El único atributo admitido es `colspan`.
-- La primera fila va en `th`. La primera columna ya sale en negrita: no necesita `<strong>`.
+- La primera fila va en `th` y es la única con estilo de título. El resto es texto: `<strong>` solo para destacar un dato, nunca en la primera columna.
 - Hasta cinco columnas de datos cortos entran en un celular. Con textos largos, dos o tres.
 - Se edita solo la versión en español: la inglesa se traduce sola.
 - La voz del artículo no lee las tablas: el dato importante va también en el texto.
