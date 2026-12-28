@@ -1,6 +1,6 @@
 ---
 name: identidad-visual
-description: Aplicar la identidad visual de Criptonautas al generar cualquier pieza — PDF, presentación, placa, portada, tema, sitio o imagen. Usar antes de elegir colores, tipografías o poner el logo, y antes de escribir CSS de marca.
+description: Aplicar la identidad visual de Criptonautas al generar cualquier pieza — PDF, presentación, placa, portada, tabla del blog, tema, sitio o imagen. Usar antes de elegir colores, tipografías o poner el logo, y antes de escribir CSS de marca.
 ---
 
 # Identidad visual
@@ -70,6 +70,23 @@ Sin caras fantasma: nada de cabezas como óvalos lisos con contorno. Quien no de
 - **Reproducible:** la misma fuente da el mismo archivo, byte a byte. Fechas fijas en los builds, nada de reloj ni azar.
 - `dist/` y `docs/` del kit son generados: se edita `src/` y se corre `make`. Nunca se editan a mano.
 
-## 7. Qué no está cerrado
+## 7. Blog (Ghost)
+
+**Tablas: HTML pelado en una tarjeta HTML.** El tema pone marco, colores, esquinas y modo oscuro.
+
+```html
+<table>
+<tr><th>Activo</th><th>5 años</th></tr>
+<tr><td>Oro</td><td>+143%</td></tr>
+</table>
+```
+
+- Sin `style`, `class` ni anchos: pisan el tema y rompen el modo oscuro. El único atributo admitido es `colspan`.
+- La primera fila va en `th`. La primera columna ya sale en negrita: no necesita `<strong>`.
+- Hasta cinco columnas de datos cortos entran en un celular. Con textos largos, dos o tres.
+- Se edita solo la versión en español: la inglesa se traduce sola.
+- La voz del artículo no lee las tablas: el dato importante va también en el texto.
+
+## 8. Qué no está cerrado
 
 Dos puntos siguen en revisión y conviene no inventarlos: el valor vigente de Accent 2 —el que manda es el de `tokens.json`, no el que pueda tener copiado una pieza vieja— y la tipografía de los PDF de captación. Referencias del método: `color-system-v02.md` y `typography-guidelines.md`.
